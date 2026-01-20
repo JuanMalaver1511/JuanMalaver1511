@@ -1,4 +1,4 @@
-# 👋 Hola, soy Juan Manuel
+# Hola, soy Juan Manuel
 
 Ingeniero de Sistemas y Desarrollador de software.  
 
