@@ -61,8 +61,7 @@ const juan = {
 
 </td>
 <td align="center" width="40%">
-
-<img src="https://campusvirtual.santototunja.edu.co/app/ChatIA/juan_pixel_robot.gif" width="180" alt="Pixel robot coding" />
+<img src="https://campusvirtual.santototunja.edu.co/app/ChatIA/juan_pixel_robot.gif?v=2" width="180" alt="Pixel robot coding" />
 
 <br/>
 
