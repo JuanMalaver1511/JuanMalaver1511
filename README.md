@@ -44,19 +44,54 @@ const juan = {
 - Developing products that solve real-world problems.
 - Improving software architecture and development practices.
 
-## 📊 GitHub Stats
+
+## 📡 GitHub Activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=JuanMalaver1511&show_icons=true&theme=transparent&hide_border=true&title_color=007ACB&icon_color=007ACB" />
+<img src="https://img.shields.io/badge/DEVELOPER%20STATUS-ACTIVE-007ACB?style=for-the-badge&labelColor=0D1117" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanMalaver1511&layout=compact&theme=transparent&hide_border=true&title_color=007ACB" />
+<br/><br/>
+
+<table>
+<tr>
+<td align="center" width="60%">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=JuanMalaver1511&theme=dark&background=0D1117&hide_border=true&ring=007ACB&fire=007ACB&currStreakLabel=007ACB&sideLabels=8B949E&dates=8B949E" width="100%" alt="GitHub streak stats" />
+
+</td>
+<td align="center" width="40%">
+
+<img src="https://campusvirtual.santototunja.edu.co/app/ChatIA/juan_pixel_robot.gif" width="180" alt="Pixel robot coding" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=JuanMalaver1511&theme=transparent&hide_border=true&ring=007ACB&fire=007ACB&currStreakLabel=007ACB" />
+<sub>Always building something.</sub>
+
+</td>
+</tr>
+</table>
 
 </div>
+
+### `~/contributions`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JuanMalaver1511&bg_color=0D1117&color=007ACB&line=007ACB&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+
+</div>
+
+---
+
+<div align="center">
+
+<a href="https://github.com/JuanMalaver1511">
+  <img src="https://img.shields.io/badge/VIEW%20PROFILE-007ACB?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
 
 ## 🌐 Connect With Me
 
