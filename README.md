@@ -3,11 +3,11 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=FE8005&center=true&vCenter=true&width=600&lines=Software+Engineer;Full+Stack+Developer;Building+digital+experiences;Turning+ideas+into+code" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=007ACB&center=true&vCenter=true&width=600&lines=Software+Engineer;Full+Stack+Developer;Building+digital+experiences;Turning+ideas+into+code" alt="Typing animation" />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:FE8005&height=120&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:007ACB&height=120&section=header" width="100%" />
 
 </div>
 
@@ -48,13 +48,13 @@ const juan = {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=FE8005&icon_color=FE8005" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=JuanMalaver1511&show_icons=true&theme=transparent&hide_border=true&title_color=007ACB&icon_color=007ACB" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=FE8005" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JuanMalaver1511&layout=compact&theme=transparent&hide_border=true&title_color=007ACB" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=transparent&hide_border=true&ring=FE8005&fire=FE8005&currStreakLabel=FE8005" />
+<img src="https://streak-stats.demolab.com?user=JuanMalaver1511&theme=transparent&hide_border=true&ring=007ACB&fire=007ACB&currStreakLabel=007ACB" />
 
 </div>
 
@@ -63,10 +63,10 @@ const juan = {
 <div align="center">
 
 <a href="mailto:juanmalaver1511@gmail.com">
-  <img src="https://img.shields.io/badge/Email-FE8005?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-007ACB?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/JuanMalaver1511">
   <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
@@ -76,7 +76,7 @@ const juan = {
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=FE8005" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=JuanMalaver1511&style=flat-square&color=007ACB" alt="Profile views" />
 
 <br/>
 
