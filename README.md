@@ -3,11 +3,13 @@
 
 <div align="center">
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:007ACB&height=120&section=header" width="100%" />
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=007ACB&center=true&vCenter=true&width=600&lines=Software+Engineer;Full+Stack+Developer;Building+digital+experiences;Turning+ideas+into+code" alt="Typing animation" />
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:007ACB&height=120&section=header" width="100%" />
 
 </div>
 
